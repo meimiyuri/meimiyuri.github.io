@@ -140,5 +140,18 @@ svg #fish6 {
 		transform: translateY(-3px);
 	}
 }
+/* Keep the fish SVG from covering content */
+.fish {
+  position: fixed;     /* or absolute; either works */
+  inset: 0;            /* stretch to viewport, if you want it as a background */
+  width: 100%;
+  height: 100%;
+  z-index: -1;         /* sit behind everything */
+  pointer-events: none;/* don't intercept clicks/taps */
+  display: block;
+}
+
+/* If you don't want to see it at all for now, just hide it: */
+/* .fish { display: none; } */
 
 /*END Fish Animation*/
